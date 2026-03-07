@@ -26,9 +26,12 @@ export default function Navbar() {
         <Link href={"/contact"}>Contact</Link>
       </li>
       {accessToken && (
-        <li>
+        <li className="flex flex-row gap-4">
           <Link href={"/profile"}>Profile</Link>
+          <Link href={"/booking"}>Booking</Link>
         </li>
+        
+        
       )}
     </>
   );

@@ -10,7 +10,7 @@ export function AuthProvider({ children }) {
   const login = (token) => {
     setAccessToken(token);       // React state
     setApiAccessToken(token);    // Axios interceptor
-    console.log("Logged in token:", token);
+    ("Logged in token:", token);
   };
 
   const logout = () => {

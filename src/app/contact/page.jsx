@@ -5,7 +5,7 @@ import { MailOutlined, PhoneOutlined, EnvironmentOutlined } from "@ant-design/ic
 
 export default function ContactPage() {
   const onFinish = (values) => {
-    console.log("Message submitted:", values);
+    ("Message submitted:", values);
     message.success("Your message has been sent!");
   };
 

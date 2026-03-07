@@ -22,7 +22,7 @@ export default function ProfilePage() {
         const res = await api.get("/api/auth/profile");
         setUser(res.data);
       } catch (err) {
-        console.log(err.response?.data || err);
+        (err.response?.data || err);
       }
     };
 
